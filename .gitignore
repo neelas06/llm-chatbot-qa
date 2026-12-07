@@ -1,5 +1,22 @@
+# Virtual environments
 venv/
+.venv/
+env/
+
+# Python cache
 __pycache__/
+*.pyc
+
+# Test artifacts
 .pytest_cache/
-.env
 report.html
+assets/
+
+# Secrets (never commit API keys)
+.env
+*.env
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
